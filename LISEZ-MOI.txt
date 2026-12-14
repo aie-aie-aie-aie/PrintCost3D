@@ -1,0 +1,16 @@
+PAGE PUBLIQUE DES CONDITIONS (Vercel)
+
+Fichier : index.html (une seule page, sans dependance externe).
+
+Publier sur Vercel
+  - Mettre index.html dans un projet Vercel (dossier public ou racine d'un projet statique),
+    par exemple dans un projet dedie « conditions » : l'adresse sera https://<projet>.vercel.app
+    ou une adresse de votre site, ex. https://votresite.fr/conditions
+  - Renseigner cette adresse : dans la fiche Google Play (politique de confidentialite)
+    et dans la constante LEGAL_URL de l'application.
+
+Avant publication
+  - Les passages surlignes en jaune [entre crochets] sont encore a completer : mediateur,
+    verification de l'hebergeur, du texte sur la garantie, des licences, des services exterieurs.
+    Une fois completes, retirer les crochets et la balise <mark class="todo"> correspondante.
+  - Mettre a jour la date « Derniere mise a jour » a chaque changement.
